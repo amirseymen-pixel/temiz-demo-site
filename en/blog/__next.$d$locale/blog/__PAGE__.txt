@@ -1,0 +1,34 @@
+3:"$Sreact.fragment"
+4:"/temiz-demo-site/_next/static/chunks/1ua2kfq9s-me6.js"
+5:I[39756,["$4"],"default"]
+6:I[37457,["$4"],"default"]
+b:"/temiz-demo-site/_next/static/chunks/26dmcdfkzie90.js"
+c:"/temiz-demo-site/_next/static/chunks/251ekg_lg9v_f.js"
+d:"/temiz-demo-site/_next/static/chunks/32tr3e_7gvhwc.js"
+e:"/temiz-demo-site/_next/static/chunks/3uk1mwqtttk0i.js"
+f:"/temiz-demo-site/_next/static/chunks/1gh9hk9i7n0hy.js"
+10:I[37090,["$b","$c","$d","$e","$f"],"Reveal"]
+11:I[81194,["$b","$c","$d","$e","$f"],"SplitText"]
+12:I[98813,["$b","$c","$d","$e","$f"],"BlogExplorer"]
+13:I[97367,["$4"],"OutletBoundary"]
+14:"$Sreact.suspense"
+17:"ViewportBoundary"
+18:I[97367,["$4"],"$17"]
+19:"MetadataBoundary"
+1a:I[97367,["$4"],"$19"]
+1b:I[27201,["$4"],"IconMark"]
+8:X
+8:C
+9:X
+a:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$3","c",{"children":[[["$","section",null,{"className":"relative overflow-hidden border-b border-line pb-14 pt-36 md:pb-20 md:pt-44","children":["$undefined",["$","div",null,{"className":"aurora opacity-70","aria-hidden":"true","children":[["$","span",null,{}],["$","span",null,{}],["$","span",null,{}]]}],["$","div",null,{"className":"container-x relative","children":[["$","$L10",null,{"y":12,"children":["$","p",null,{"className":"label-caps mb-5 flex items-center gap-3","children":[["$","span",null,{"aria-hidden":"true","className":"h-px w-8 bg-gold"}],"Insights"]}]}],["$","$L11",null,{"as":"h1","trigger":"mount","delay":0.1,"text":"Guides, tips and market news","className":"max-w-5xl text-[clamp(2.5rem,6.5vw,5.5rem)]"}],["$","$L10",null,{"delay":0.3,"children":["$","p",null,{"className":"mt-6 max-w-2xl text-lg text-muted md:text-xl","children":"Straightforward articles written by our own advisers, to help you decide with confidence."}]}],"$undefined"]}]]}],["$","section",null,{"className":"container-x py-14 md:py-20","children":["$","$L12",null,{}]}]],[["$","script","script-0",{"src":"/temiz-demo-site/_next/static/chunks/1gh9hk9i7n0hy.js","async":true}]],["$","$L13",null,{"children":["$","$14",null,{"name":"Next.MetadataOutlet","children":"$@15"}]}]]}],"p":"$@16","v":null,"s":"$9"}}]]
+2:[["children",{"s":"blog","h":64,"d":{"r":["$","$3","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}]}]]}],"p":"$@7","v":"$8","s":"$9"},"c":"$Qa"}]]
+1:[["children",{"s":{"n":"locale","t":"d","k":"en","s":[]},"h":48,"c":"$Q2"}]]
+0:{"t":{"t":{"s":"","h":80,"c":"$Q1"},"h":{"r":["$","$3","h",{"children":[null,["$","$L18",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}],["$","meta","2",{"name":"theme-color","content":"#0b0b0c"}],["$","meta","3",{"name":"color-scheme","content":"dark"}]]}],["$","$L1a",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$14",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Insights & Guides | [AGENCY NAME]"}],["$","meta","1",{"name":"description","content":"Plain-language guides to buying, renting, selling and investing in property, plus regular market reports for [CITY, COUNTRY]."}],["$","meta","2",{"name":"application-name","content":"[AGENCY NAME]"}],["$","link","3",{"rel":"manifest","href":"/temiz-demo-site/manifest.webmanifest"}],["$","meta","4",{"name":"robots","content":"noindex, nofollow"}],["$","link","5",{"rel":"canonical","href":"https://www.example.com/en/blog/"}],["$","link","6",{"rel":"alternate","hrefLang":"en","href":"https://www.example.com/en/blog/"}],["$","link","7",{"rel":"alternate","hrefLang":"tr","href":"https://www.example.com/tr/blog/"}],["$","link","8",{"rel":"alternate","hrefLang":"x-default","href":"https://www.example.com/en/blog/"}],["$","meta","9",{"name":"format-detection","content":"telephone=no"}],["$","meta","10",{"property":"og:title","content":"Insights & Guides | [AGENCY NAME]"}],["$","meta","11",{"property":"og:description","content":"Plain-language guides to buying, renting, selling and investing in property, plus regular market reports for [CITY, COUNTRY]."}],["$","meta","12",{"property":"og:url","content":"https://www.example.com/en/blog/"}],["$","meta","13",{"property":"og:site_name","content":"[AGENCY NAME]"}],["$","meta","14",{"property":"og:locale","content":"en_US"}],["$","meta","15",{"property":"og:image","content":"https://www.example.com/en/opengraph-image"}],["$","meta","16",{"property":"og:image:width","content":"1200"}],["$","meta","17",{"property":"og:image:height","content":"630"}],["$","meta","18",{"property":"og:image:alt","content":"Insights & Guides"}],["$","meta","19",{"property":"og:locale:alternate","content":"tr_TR"}],["$","meta","20",{"property":"og:type","content":"website"}],["$","meta","21",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","22",{"name":"twitter:title","content":"Insights & Guides | [AGENCY NAME]"}],["$","meta","23",{"name":"twitter:description","content":"Plain-language guides to buying, renting, selling and investing in property, plus regular market reports for [CITY, COUNTRY]."}],["$","meta","24",{"name":"twitter:image","content":"https://www.example.com/en/opengraph-image"}],["$","link","25",{"rel":"icon","href":"/temiz-demo-site/icon.svg?icon.3qkzpdu72l3ey.svg","sizes":"any","type":"image/svg+xml"}],["$","link","26",{"rel":"apple-touch-icon","href":"/apple-icon?16be4ce400fad13e","type":"image/png","sizes":"180x180"}],["$","$L1b","27",{}]]}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"p":"$@1c","v":null,"s":"$9"}},"a":"$@1d","u":"$@1e","b":"DDEd5jsEGPkxk7EZwZtwe"}
+15:null
+1e:true
+9:300
+9:C
+1d:0
+7:"$undefined"
+1c:"$undefined"
+16:"$undefined"

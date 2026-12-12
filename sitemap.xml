@@ -1,0 +1,827 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+<url>
+<loc>https://www.example.com/en</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://www.example.com/en" />
+<xhtml:link rel="alternate" hreflang="tr" href="https://www.example.com/tr" />
+<changefreq>daily</changefreq>
+<priority>1</priority>
+</url>
+<url>
+<loc>https://www.example.com/tr</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://www.example.com/en" />
+<xhtml:link rel="alternate" hreflang="tr" href="https://www.example.com/tr" />
+<changefreq>daily</changefreq>
+<priority>1</priority>
+</url>
+<url>
+<loc>https://www.example.com/en/properties</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://www.example.com/en/properties" />
+<xhtml:link rel="alternate" hreflang="tr" href="https://www.example.com/tr/properties" />
+<changefreq>daily</changefreq>
+<priority>0.9</priority>
+</url>
+<url>
+<loc>https://www.example.com/tr/properties</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://www.example.com/en/properties" />
+<xhtml:link rel="alternate" hreflang="tr" href="https://www.example.com/tr/properties" />
+<changefreq>daily</changefreq>
+<priority>0.9</priority>
+</url>
+<url>
+<loc>https://www.example.com/en/projects</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://www.example.com/en/projects" />
+<xhtml:link rel="alternate" hreflang="tr" href="https://www.example.com/tr/projects" />
+<changefreq>weekly</changefreq>
+<priority>0.8</priority>
+</url>
+<url>
+<loc>https://www.example.com/tr/projects</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://www.example.com/en/projects" />
+<xhtml:link rel="alternate" hreflang="tr" href="https://www.example.com/tr/projects" />
+<changefreq>weekly</changefreq>
+<priority>0.8</priority>
+</url>
+<url>
+<loc>https://www.example.com/en/sell</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://www.example.com/en/sell" />
+<xhtml:link rel="alternate" hreflang="tr" href="https://www.example.com/tr/sell" />
+<changefreq>monthly</changefreq>
+<priority>0.8</priority>
+</url>
+<url>
+<loc>https://www.example.com/tr/sell</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://www.example.com/en/sell" />
+<xhtml:link rel="alternate" hreflang="tr" href="https://www.example.com/tr/sell" />
+<changefreq>monthly</changefreq>
+<priority>0.8</priority>
+</url>
+<url>
+<loc>https://www.example.com/en/team</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://www.example.com/en/team" />
+<xhtml:link rel="alternate" hreflang="tr" href="https://www.example.com/tr/team" />
+<changefreq>monthly</changefreq>
+<priority>0.6</priority>
+</url>
+<url>
+<loc>https://www.example.com/tr/team</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://www.example.com/en/team" />
+<xhtml:link rel="alternate" hreflang="tr" href="https://www.example.com/tr/team" />
+<changefreq>monthly</changefreq>
+<priority>0.6</priority>
+</url>
+<url>
+<loc>https://www.example.com/en/about</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://www.example.com/en/about" />
+<xhtml:link rel="alternate" hreflang="tr" href="https://www.example.com/tr/about" />
+<changefreq>monthly</changefreq>
+<priority>0.6</priority>
+</url>
+<url>
+<loc>https://www.example.com/tr/about</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://www.example.com/en/about" />
+<xhtml:link rel="alternate" hreflang="tr" href="https://www.example.com/tr/about" />
+<changefreq>monthly</changefreq>
+<priority>0.6</priority>
+</url>
+<url>
+<loc>https://www.example.com/en/blog</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://www.example.com/en/blog" />
+<xhtml:link rel="alternate" hreflang="tr" href="https://www.example.com/tr/blog" />
+<changefreq>weekly</changefreq>
+<priority>0.7</priority>
+</url>
+<url>
+<loc>https://www.example.com/tr/blog</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://www.example.com/en/blog" />
+<xhtml:link rel="alternate" hreflang="tr" href="https://www.example.com/tr/blog" />
+<changefreq>weekly</changefreq>
+<priority>0.7</priority>
+</url>
+<url>
+<loc>https://www.example.com/en/contact</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://www.example.com/en/contact" />
+<xhtml:link rel="alternate" hreflang="tr" href="https://www.example.com/tr/contact" />
+<changefreq>monthly</changefreq>
+<priority>0.7</priority>
+</url>
+<url>
+<loc>https://www.example.com/tr/contact</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://www.example.com/en/contact" />
+<xhtml:link rel="alternate" hreflang="tr" href="https://www.example.com/tr/contact" />
+<changefreq>monthly</changefreq>
+<priority>0.7</priority>
+</url>
+<url>
+<loc>https://www.example.com/en/privacy</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://www.example.com/en/privacy" />
+<xhtml:link rel="alternate" hreflang="tr" href="https://www.example.com/tr/privacy" />
+<changefreq>monthly</changefreq>
+<priority>0.2</priority>
+</url>
+<url>
+<loc>https://www.example.com/tr/privacy</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://www.example.com/en/privacy" />
+<xhtml:link rel="alternate" hreflang="tr" href="https://www.example.com/tr/privacy" />
+<changefreq>monthly</changefreq>
+<priority>0.2</priority>
+</url>
+<url>
+<loc>https://www.example.com/en/cookies</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://www.example.com/en/cookies" />
+<xhtml:link rel="alternate" hreflang="tr" href="https://www.example.com/tr/cookies" />
+<changefreq>monthly</changefreq>
+<priority>0.2</priority>
+</url>
+<url>
+<loc>https://www.example.com/tr/cookies</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://www.example.com/en/cookies" />
+<xhtml:link rel="alternate" hreflang="tr" href="https://www.example.com/tr/cookies" />
+<changefreq>monthly</changefreq>
+<priority>0.2</priority>
+</url>
+<url>
+<loc>https://www.example.com/en/properties/azure-cliff-villa</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://www.example.com/en/properties/azure-cliff-villa" />
+<xhtml:link rel="alternate" hreflang="tr" href="https://www.example.com/tr/properties/azure-cliff-villa" />
+<lastmod>2026-10-28</lastmod>
+<changefreq>weekly</changefreq>
+<priority>0.8</priority>
+</url>
+<url>
+<loc>https://www.example.com/tr/properties/azure-cliff-villa</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://www.example.com/en/properties/azure-cliff-villa" />
+<xhtml:link rel="alternate" hreflang="tr" href="https://www.example.com/tr/properties/azure-cliff-villa" />
+<lastmod>2026-10-28</lastmod>
+<changefreq>weekly</changefreq>
+<priority>0.8</priority>
+</url>
+<url>
+<loc>https://www.example.com/en/properties/olive-grove-estate</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://www.example.com/en/properties/olive-grove-estate" />
+<xhtml:link rel="alternate" hreflang="tr" href="https://www.example.com/tr/properties/olive-grove-estate" />
+<lastmod>2026-09-14</lastmod>
+<changefreq>weekly</changefreq>
+<priority>0.8</priority>
+</url>
+<url>
+<loc>https://www.example.com/tr/properties/olive-grove-estate</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://www.example.com/en/properties/olive-grove-estate" />
+<xhtml:link rel="alternate" hreflang="tr" href="https://www.example.com/tr/properties/olive-grove-estate" />
+<lastmod>2026-09-14</lastmod>
+<changefreq>weekly</changefreq>
+<priority>0.8</priority>
+</url>
+<url>
+<loc>https://www.example.com/en/properties/marina-sky-villa</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://www.example.com/en/properties/marina-sky-villa" />
+<xhtml:link rel="alternate" hreflang="tr" href="https://www.example.com/tr/properties/marina-sky-villa" />
+<lastmod>2026-11-02</lastmod>
+<changefreq>weekly</changefreq>
+<priority>0.8</priority>
+</url>
+<url>
+<loc>https://www.example.com/tr/properties/marina-sky-villa</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://www.example.com/en/properties/marina-sky-villa" />
+<xhtml:link rel="alternate" hreflang="tr" href="https://www.example.com/tr/properties/marina-sky-villa" />
+<lastmod>2026-11-02</lastmod>
+<changefreq>weekly</changefreq>
+<priority>0.8</priority>
+</url>
+<url>
+<loc>https://www.example.com/en/properties/lakeshore-modern-villa</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://www.example.com/en/properties/lakeshore-modern-villa" />
+<xhtml:link rel="alternate" hreflang="tr" href="https://www.example.com/tr/properties/lakeshore-modern-villa" />
+<lastmod>2026-08-21</lastmod>
+<changefreq>weekly</changefreq>
+<priority>0.8</priority>
+</url>
+<url>
+<loc>https://www.example.com/tr/properties/lakeshore-modern-villa</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://www.example.com/en/properties/lakeshore-modern-villa" />
+<xhtml:link rel="alternate" hreflang="tr" href="https://www.example.com/tr/properties/lakeshore-modern-villa" />
+<lastmod>2026-08-21</lastmod>
+<changefreq>weekly</changefreq>
+<priority>0.8</priority>
+</url>
+<url>
+<loc>https://www.example.com/en/properties/park-view-two-bedroom</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://www.example.com/en/properties/park-view-two-bedroom" />
+<xhtml:link rel="alternate" hreflang="tr" href="https://www.example.com/tr/properties/park-view-two-bedroom" />
+<lastmod>2026-11-05</lastmod>
+<changefreq>weekly</changefreq>
+<priority>0.8</priority>
+</url>
+<url>
+<loc>https://www.example.com/tr/properties/park-view-two-bedroom</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://www.example.com/en/properties/park-view-two-bedroom" />
+<xhtml:link rel="alternate" hreflang="tr" href="https://www.example.com/tr/properties/park-view-two-bedroom" />
+<lastmod>2026-11-05</lastmod>
+<changefreq>weekly</changefreq>
+<priority>0.8</priority>
+</url>
+<url>
+<loc>https://www.example.com/en/properties/old-town-cozy-studio</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://www.example.com/en/properties/old-town-cozy-studio" />
+<xhtml:link rel="alternate" hreflang="tr" href="https://www.example.com/tr/properties/old-town-cozy-studio" />
+<lastmod>2026-11-08</lastmod>
+<changefreq>weekly</changefreq>
+<priority>0.8</priority>
+</url>
+<url>
+<loc>https://www.example.com/tr/properties/old-town-cozy-studio</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://www.example.com/en/properties/old-town-cozy-studio" />
+<xhtml:link rel="alternate" hreflang="tr" href="https://www.example.com/tr/properties/old-town-cozy-studio" />
+<lastmod>2026-11-08</lastmod>
+<changefreq>weekly</changefreq>
+<priority>0.8</priority>
+</url>
+<url>
+<loc>https://www.example.com/en/properties/central-park-family-apartment</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://www.example.com/en/properties/central-park-family-apartment" />
+<xhtml:link rel="alternate" hreflang="tr" href="https://www.example.com/tr/properties/central-park-family-apartment" />
+<lastmod>2026-10-19</lastmod>
+<changefreq>weekly</changefreq>
+<priority>0.8</priority>
+</url>
+<url>
+<loc>https://www.example.com/tr/properties/central-park-family-apartment</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://www.example.com/en/properties/central-park-family-apartment" />
+<xhtml:link rel="alternate" hreflang="tr" href="https://www.example.com/tr/properties/central-park-family-apartment" />
+<lastmod>2026-10-19</lastmod>
+<changefreq>weekly</changefreq>
+<priority>0.8</priority>
+</url>
+<url>
+<loc>https://www.example.com/en/properties/marina-residence-three-bedroom</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://www.example.com/en/properties/marina-residence-three-bedroom" />
+<xhtml:link rel="alternate" hreflang="tr" href="https://www.example.com/tr/properties/marina-residence-three-bedroom" />
+<lastmod>2026-10-30</lastmod>
+<changefreq>weekly</changefreq>
+<priority>0.8</priority>
+</url>
+<url>
+<loc>https://www.example.com/tr/properties/marina-residence-three-bedroom</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://www.example.com/en/properties/marina-residence-three-bedroom" />
+<xhtml:link rel="alternate" hreflang="tr" href="https://www.example.com/tr/properties/marina-residence-three-bedroom" />
+<lastmod>2026-10-30</lastmod>
+<changefreq>weekly</changefreq>
+<priority>0.8</priority>
+</url>
+<url>
+<loc>https://www.example.com/en/properties/green-valley-starter-apartment</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://www.example.com/en/properties/green-valley-starter-apartment" />
+<xhtml:link rel="alternate" hreflang="tr" href="https://www.example.com/tr/properties/green-valley-starter-apartment" />
+<lastmod>2026-09-27</lastmod>
+<changefreq>weekly</changefreq>
+<priority>0.8</priority>
+</url>
+<url>
+<loc>https://www.example.com/tr/properties/green-valley-starter-apartment</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://www.example.com/en/properties/green-valley-starter-apartment" />
+<xhtml:link rel="alternate" hreflang="tr" href="https://www.example.com/tr/properties/green-valley-starter-apartment" />
+<lastmod>2026-09-27</lastmod>
+<changefreq>weekly</changefreq>
+<priority>0.8</priority>
+</url>
+<url>
+<loc>https://www.example.com/en/properties/seaside-duplex-penthouse</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://www.example.com/en/properties/seaside-duplex-penthouse" />
+<xhtml:link rel="alternate" hreflang="tr" href="https://www.example.com/tr/properties/seaside-duplex-penthouse" />
+<lastmod>2026-07-30</lastmod>
+<changefreq>weekly</changefreq>
+<priority>0.8</priority>
+</url>
+<url>
+<loc>https://www.example.com/tr/properties/seaside-duplex-penthouse</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://www.example.com/en/properties/seaside-duplex-penthouse" />
+<xhtml:link rel="alternate" hreflang="tr" href="https://www.example.com/tr/properties/seaside-duplex-penthouse" />
+<lastmod>2026-07-30</lastmod>
+<changefreq>weekly</changefreq>
+<priority>0.8</priority>
+</url>
+<url>
+<loc>https://www.example.com/en/properties/green-valley-family-house</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://www.example.com/en/properties/green-valley-family-house" />
+<xhtml:link rel="alternate" hreflang="tr" href="https://www.example.com/tr/properties/green-valley-family-house" />
+<lastmod>2026-10-12</lastmod>
+<changefreq>weekly</changefreq>
+<priority>0.8</priority>
+</url>
+<url>
+<loc>https://www.example.com/tr/properties/green-valley-family-house</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://www.example.com/en/properties/green-valley-family-house" />
+<xhtml:link rel="alternate" hreflang="tr" href="https://www.example.com/tr/properties/green-valley-family-house" />
+<lastmod>2026-10-12</lastmod>
+<changefreq>weekly</changefreq>
+<priority>0.8</priority>
+</url>
+<url>
+<loc>https://www.example.com/en/properties/hillcrest-garden-house</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://www.example.com/en/properties/hillcrest-garden-house" />
+<xhtml:link rel="alternate" hreflang="tr" href="https://www.example.com/tr/properties/hillcrest-garden-house" />
+<lastmod>2026-10-03</lastmod>
+<changefreq>weekly</changefreq>
+<priority>0.8</priority>
+</url>
+<url>
+<loc>https://www.example.com/tr/properties/hillcrest-garden-house</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://www.example.com/en/properties/hillcrest-garden-house" />
+<xhtml:link rel="alternate" hreflang="tr" href="https://www.example.com/tr/properties/hillcrest-garden-house" />
+<lastmod>2026-10-03</lastmod>
+<changefreq>weekly</changefreq>
+<priority>0.8</priority>
+</url>
+<url>
+<loc>https://www.example.com/en/properties/lakeside-bungalow</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://www.example.com/en/properties/lakeside-bungalow" />
+<xhtml:link rel="alternate" hreflang="tr" href="https://www.example.com/tr/properties/lakeside-bungalow" />
+<lastmod>2026-08-09</lastmod>
+<changefreq>weekly</changefreq>
+<priority>0.8</priority>
+</url>
+<url>
+<loc>https://www.example.com/tr/properties/lakeside-bungalow</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://www.example.com/en/properties/lakeside-bungalow" />
+<xhtml:link rel="alternate" hreflang="tr" href="https://www.example.com/tr/properties/lakeside-bungalow" />
+<lastmod>2026-08-09</lastmod>
+<changefreq>weekly</changefreq>
+<priority>0.8</priority>
+</url>
+<url>
+<loc>https://www.example.com/en/properties/old-town-stone-house</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://www.example.com/en/properties/old-town-stone-house" />
+<xhtml:link rel="alternate" hreflang="tr" href="https://www.example.com/tr/properties/old-town-stone-house" />
+<lastmod>2026-06-18</lastmod>
+<changefreq>weekly</changefreq>
+<priority>0.8</priority>
+</url>
+<url>
+<loc>https://www.example.com/tr/properties/old-town-stone-house</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://www.example.com/en/properties/old-town-stone-house" />
+<xhtml:link rel="alternate" hreflang="tr" href="https://www.example.com/tr/properties/old-town-stone-house" />
+<lastmod>2026-06-18</lastmod>
+<changefreq>weekly</changefreq>
+<priority>0.8</priority>
+</url>
+<url>
+<loc>https://www.example.com/en/properties/business-quarter-office-floor</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://www.example.com/en/properties/business-quarter-office-floor" />
+<xhtml:link rel="alternate" hreflang="tr" href="https://www.example.com/tr/properties/business-quarter-office-floor" />
+<lastmod>2026-10-22</lastmod>
+<changefreq>weekly</changefreq>
+<priority>0.8</priority>
+</url>
+<url>
+<loc>https://www.example.com/tr/properties/business-quarter-office-floor</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://www.example.com/en/properties/business-quarter-office-floor" />
+<xhtml:link rel="alternate" hreflang="tr" href="https://www.example.com/tr/properties/business-quarter-office-floor" />
+<lastmod>2026-10-22</lastmod>
+<changefreq>weekly</changefreq>
+<priority>0.8</priority>
+</url>
+<url>
+<loc>https://www.example.com/en/properties/glass-tower-office</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://www.example.com/en/properties/glass-tower-office" />
+<xhtml:link rel="alternate" hreflang="tr" href="https://www.example.com/tr/properties/glass-tower-office" />
+<lastmod>2026-09-08</lastmod>
+<changefreq>weekly</changefreq>
+<priority>0.8</priority>
+</url>
+<url>
+<loc>https://www.example.com/tr/properties/glass-tower-office</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://www.example.com/en/properties/glass-tower-office" />
+<xhtml:link rel="alternate" hreflang="tr" href="https://www.example.com/tr/properties/glass-tower-office" />
+<lastmod>2026-09-08</lastmod>
+<changefreq>weekly</changefreq>
+<priority>0.8</priority>
+</url>
+<url>
+<loc>https://www.example.com/en/properties/central-park-studio-office</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://www.example.com/en/properties/central-park-studio-office" />
+<xhtml:link rel="alternate" hreflang="tr" href="https://www.example.com/tr/properties/central-park-studio-office" />
+<lastmod>2026-10-27</lastmod>
+<changefreq>weekly</changefreq>
+<priority>0.8</priority>
+</url>
+<url>
+<loc>https://www.example.com/tr/properties/central-park-studio-office</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://www.example.com/en/properties/central-park-studio-office" />
+<xhtml:link rel="alternate" hreflang="tr" href="https://www.example.com/tr/properties/central-park-studio-office" />
+<lastmod>2026-10-27</lastmod>
+<changefreq>weekly</changefreq>
+<priority>0.8</priority>
+</url>
+<url>
+<loc>https://www.example.com/en/properties/old-town-corner-shop</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://www.example.com/en/properties/old-town-corner-shop" />
+<xhtml:link rel="alternate" hreflang="tr" href="https://www.example.com/tr/properties/old-town-corner-shop" />
+<lastmod>2026-09-19</lastmod>
+<changefreq>weekly</changefreq>
+<priority>0.8</priority>
+</url>
+<url>
+<loc>https://www.example.com/tr/properties/old-town-corner-shop</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://www.example.com/en/properties/old-town-corner-shop" />
+<xhtml:link rel="alternate" hreflang="tr" href="https://www.example.com/tr/properties/old-town-corner-shop" />
+<lastmod>2026-09-19</lastmod>
+<changefreq>weekly</changefreq>
+<priority>0.8</priority>
+</url>
+<url>
+<loc>https://www.example.com/en/properties/marina-boutique-unit</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://www.example.com/en/properties/marina-boutique-unit" />
+<xhtml:link rel="alternate" hreflang="tr" href="https://www.example.com/tr/properties/marina-boutique-unit" />
+<lastmod>2026-11-01</lastmod>
+<changefreq>weekly</changefreq>
+<priority>0.8</priority>
+</url>
+<url>
+<loc>https://www.example.com/tr/properties/marina-boutique-unit</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://www.example.com/en/properties/marina-boutique-unit" />
+<xhtml:link rel="alternate" hreflang="tr" href="https://www.example.com/tr/properties/marina-boutique-unit" />
+<lastmod>2026-11-01</lastmod>
+<changefreq>weekly</changefreq>
+<priority>0.8</priority>
+</url>
+<url>
+<loc>https://www.example.com/en/properties/neighbourhood-shop-central-park</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://www.example.com/en/properties/neighbourhood-shop-central-park" />
+<xhtml:link rel="alternate" hreflang="tr" href="https://www.example.com/tr/properties/neighbourhood-shop-central-park" />
+<lastmod>2026-08-26</lastmod>
+<changefreq>weekly</changefreq>
+<priority>0.8</priority>
+</url>
+<url>
+<loc>https://www.example.com/tr/properties/neighbourhood-shop-central-park</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://www.example.com/en/properties/neighbourhood-shop-central-park" />
+<xhtml:link rel="alternate" hreflang="tr" href="https://www.example.com/tr/properties/neighbourhood-shop-central-park" />
+<lastmod>2026-08-26</lastmod>
+<changefreq>weekly</changefreq>
+<priority>0.8</priority>
+</url>
+<url>
+<loc>https://www.example.com/en/properties/green-valley-building-plot</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://www.example.com/en/properties/green-valley-building-plot" />
+<xhtml:link rel="alternate" hreflang="tr" href="https://www.example.com/tr/properties/green-valley-building-plot" />
+<lastmod>2026-07-15</lastmod>
+<changefreq>weekly</changefreq>
+<priority>0.8</priority>
+</url>
+<url>
+<loc>https://www.example.com/tr/properties/green-valley-building-plot</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://www.example.com/en/properties/green-valley-building-plot" />
+<xhtml:link rel="alternate" hreflang="tr" href="https://www.example.com/tr/properties/green-valley-building-plot" />
+<lastmod>2026-07-15</lastmod>
+<changefreq>weekly</changefreq>
+<priority>0.8</priority>
+</url>
+<url>
+<loc>https://www.example.com/en/properties/lakeside-garden-plot</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://www.example.com/en/properties/lakeside-garden-plot" />
+<xhtml:link rel="alternate" hreflang="tr" href="https://www.example.com/tr/properties/lakeside-garden-plot" />
+<lastmod>2026-09-02</lastmod>
+<changefreq>weekly</changefreq>
+<priority>0.8</priority>
+</url>
+<url>
+<loc>https://www.example.com/tr/properties/lakeside-garden-plot</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://www.example.com/en/properties/lakeside-garden-plot" />
+<xhtml:link rel="alternate" hreflang="tr" href="https://www.example.com/tr/properties/lakeside-garden-plot" />
+<lastmod>2026-09-02</lastmod>
+<changefreq>weekly</changefreq>
+<priority>0.8</priority>
+</url>
+<url>
+<loc>https://www.example.com/en/properties/seaside-development-land</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://www.example.com/en/properties/seaside-development-land" />
+<xhtml:link rel="alternate" hreflang="tr" href="https://www.example.com/tr/properties/seaside-development-land" />
+<lastmod>2026-06-30</lastmod>
+<changefreq>weekly</changefreq>
+<priority>0.8</priority>
+</url>
+<url>
+<loc>https://www.example.com/tr/properties/seaside-development-land</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://www.example.com/en/properties/seaside-development-land" />
+<xhtml:link rel="alternate" hreflang="tr" href="https://www.example.com/tr/properties/seaside-development-land" />
+<lastmod>2026-06-30</lastmod>
+<changefreq>weekly</changefreq>
+<priority>0.8</priority>
+</url>
+<url>
+<loc>https://www.example.com/en/properties/aurora-residences-one-bedroom</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://www.example.com/en/properties/aurora-residences-one-bedroom" />
+<xhtml:link rel="alternate" hreflang="tr" href="https://www.example.com/tr/properties/aurora-residences-one-bedroom" />
+<lastmod>2026-11-04</lastmod>
+<changefreq>weekly</changefreq>
+<priority>0.8</priority>
+</url>
+<url>
+<loc>https://www.example.com/tr/properties/aurora-residences-one-bedroom</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://www.example.com/en/properties/aurora-residences-one-bedroom" />
+<xhtml:link rel="alternate" hreflang="tr" href="https://www.example.com/tr/properties/aurora-residences-one-bedroom" />
+<lastmod>2026-11-04</lastmod>
+<changefreq>weekly</changefreq>
+<priority>0.8</priority>
+</url>
+<url>
+<loc>https://www.example.com/en/properties/aurora-residences-two-bedroom</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://www.example.com/en/properties/aurora-residences-two-bedroom" />
+<xhtml:link rel="alternate" hreflang="tr" href="https://www.example.com/tr/properties/aurora-residences-two-bedroom" />
+<lastmod>2026-10-16</lastmod>
+<changefreq>weekly</changefreq>
+<priority>0.8</priority>
+</url>
+<url>
+<loc>https://www.example.com/tr/properties/aurora-residences-two-bedroom</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://www.example.com/en/properties/aurora-residences-two-bedroom" />
+<xhtml:link rel="alternate" hreflang="tr" href="https://www.example.com/tr/properties/aurora-residences-two-bedroom" />
+<lastmod>2026-10-16</lastmod>
+<changefreq>weekly</changefreq>
+<priority>0.8</priority>
+</url>
+<url>
+<loc>https://www.example.com/en/properties/cedar-hills-villa</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://www.example.com/en/properties/cedar-hills-villa" />
+<xhtml:link rel="alternate" hreflang="tr" href="https://www.example.com/tr/properties/cedar-hills-villa" />
+<lastmod>2026-09-30</lastmod>
+<changefreq>weekly</changefreq>
+<priority>0.8</priority>
+</url>
+<url>
+<loc>https://www.example.com/tr/properties/cedar-hills-villa</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://www.example.com/en/properties/cedar-hills-villa" />
+<xhtml:link rel="alternate" hreflang="tr" href="https://www.example.com/tr/properties/cedar-hills-villa" />
+<lastmod>2026-09-30</lastmod>
+<changefreq>weekly</changefreq>
+<priority>0.8</priority>
+</url>
+<url>
+<loc>https://www.example.com/en/properties/parkline-towers-two-bedroom</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://www.example.com/en/properties/parkline-towers-two-bedroom" />
+<xhtml:link rel="alternate" hreflang="tr" href="https://www.example.com/tr/properties/parkline-towers-two-bedroom" />
+<lastmod>2026-11-06</lastmod>
+<changefreq>weekly</changefreq>
+<priority>0.8</priority>
+</url>
+<url>
+<loc>https://www.example.com/tr/properties/parkline-towers-two-bedroom</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://www.example.com/en/properties/parkline-towers-two-bedroom" />
+<xhtml:link rel="alternate" hreflang="tr" href="https://www.example.com/tr/properties/parkline-towers-two-bedroom" />
+<lastmod>2026-11-06</lastmod>
+<changefreq>weekly</changefreq>
+<priority>0.8</priority>
+</url>
+<url>
+<loc>https://www.example.com/en/properties/meridian-hub-office-suite</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://www.example.com/en/properties/meridian-hub-office-suite" />
+<xhtml:link rel="alternate" hreflang="tr" href="https://www.example.com/tr/properties/meridian-hub-office-suite" />
+<lastmod>2026-10-08</lastmod>
+<changefreq>weekly</changefreq>
+<priority>0.8</priority>
+</url>
+<url>
+<loc>https://www.example.com/tr/properties/meridian-hub-office-suite</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://www.example.com/en/properties/meridian-hub-office-suite" />
+<xhtml:link rel="alternate" hreflang="tr" href="https://www.example.com/tr/properties/meridian-hub-office-suite" />
+<lastmod>2026-10-08</lastmod>
+<changefreq>weekly</changefreq>
+<priority>0.8</priority>
+</url>
+<url>
+<loc>https://www.example.com/en/projects/aurora-residences</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://www.example.com/en/projects/aurora-residences" />
+<xhtml:link rel="alternate" hreflang="tr" href="https://www.example.com/tr/projects/aurora-residences" />
+<changefreq>weekly</changefreq>
+<priority>0.8</priority>
+</url>
+<url>
+<loc>https://www.example.com/tr/projects/aurora-residences</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://www.example.com/en/projects/aurora-residences" />
+<xhtml:link rel="alternate" hreflang="tr" href="https://www.example.com/tr/projects/aurora-residences" />
+<changefreq>weekly</changefreq>
+<priority>0.8</priority>
+</url>
+<url>
+<loc>https://www.example.com/en/projects/cedar-hills-villas</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://www.example.com/en/projects/cedar-hills-villas" />
+<xhtml:link rel="alternate" hreflang="tr" href="https://www.example.com/tr/projects/cedar-hills-villas" />
+<changefreq>weekly</changefreq>
+<priority>0.8</priority>
+</url>
+<url>
+<loc>https://www.example.com/tr/projects/cedar-hills-villas</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://www.example.com/en/projects/cedar-hills-villas" />
+<xhtml:link rel="alternate" hreflang="tr" href="https://www.example.com/tr/projects/cedar-hills-villas" />
+<changefreq>weekly</changefreq>
+<priority>0.8</priority>
+</url>
+<url>
+<loc>https://www.example.com/en/projects/parkline-towers</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://www.example.com/en/projects/parkline-towers" />
+<xhtml:link rel="alternate" hreflang="tr" href="https://www.example.com/tr/projects/parkline-towers" />
+<changefreq>weekly</changefreq>
+<priority>0.8</priority>
+</url>
+<url>
+<loc>https://www.example.com/tr/projects/parkline-towers</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://www.example.com/en/projects/parkline-towers" />
+<xhtml:link rel="alternate" hreflang="tr" href="https://www.example.com/tr/projects/parkline-towers" />
+<changefreq>weekly</changefreq>
+<priority>0.8</priority>
+</url>
+<url>
+<loc>https://www.example.com/en/projects/meridian-business-hub</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://www.example.com/en/projects/meridian-business-hub" />
+<xhtml:link rel="alternate" hreflang="tr" href="https://www.example.com/tr/projects/meridian-business-hub" />
+<changefreq>weekly</changefreq>
+<priority>0.8</priority>
+</url>
+<url>
+<loc>https://www.example.com/tr/projects/meridian-business-hub</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://www.example.com/en/projects/meridian-business-hub" />
+<xhtml:link rel="alternate" hreflang="tr" href="https://www.example.com/tr/projects/meridian-business-hub" />
+<changefreq>weekly</changefreq>
+<priority>0.8</priority>
+</url>
+<url>
+<loc>https://www.example.com/en/team/elif-yildirim</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://www.example.com/en/team/elif-yildirim" />
+<xhtml:link rel="alternate" hreflang="tr" href="https://www.example.com/tr/team/elif-yildirim" />
+<changefreq>monthly</changefreq>
+<priority>0.5</priority>
+</url>
+<url>
+<loc>https://www.example.com/tr/team/elif-yildirim</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://www.example.com/en/team/elif-yildirim" />
+<xhtml:link rel="alternate" hreflang="tr" href="https://www.example.com/tr/team/elif-yildirim" />
+<changefreq>monthly</changefreq>
+<priority>0.5</priority>
+</url>
+<url>
+<loc>https://www.example.com/en/team/daniel-brooks</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://www.example.com/en/team/daniel-brooks" />
+<xhtml:link rel="alternate" hreflang="tr" href="https://www.example.com/tr/team/daniel-brooks" />
+<changefreq>monthly</changefreq>
+<priority>0.5</priority>
+</url>
+<url>
+<loc>https://www.example.com/tr/team/daniel-brooks</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://www.example.com/en/team/daniel-brooks" />
+<xhtml:link rel="alternate" hreflang="tr" href="https://www.example.com/tr/team/daniel-brooks" />
+<changefreq>monthly</changefreq>
+<priority>0.5</priority>
+</url>
+<url>
+<loc>https://www.example.com/en/team/mehmet-kaya</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://www.example.com/en/team/mehmet-kaya" />
+<xhtml:link rel="alternate" hreflang="tr" href="https://www.example.com/tr/team/mehmet-kaya" />
+<changefreq>monthly</changefreq>
+<priority>0.5</priority>
+</url>
+<url>
+<loc>https://www.example.com/tr/team/mehmet-kaya</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://www.example.com/en/team/mehmet-kaya" />
+<xhtml:link rel="alternate" hreflang="tr" href="https://www.example.com/tr/team/mehmet-kaya" />
+<changefreq>monthly</changefreq>
+<priority>0.5</priority>
+</url>
+<url>
+<loc>https://www.example.com/en/team/anna-petrova</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://www.example.com/en/team/anna-petrova" />
+<xhtml:link rel="alternate" hreflang="tr" href="https://www.example.com/tr/team/anna-petrova" />
+<changefreq>monthly</changefreq>
+<priority>0.5</priority>
+</url>
+<url>
+<loc>https://www.example.com/tr/team/anna-petrova</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://www.example.com/en/team/anna-petrova" />
+<xhtml:link rel="alternate" hreflang="tr" href="https://www.example.com/tr/team/anna-petrova" />
+<changefreq>monthly</changefreq>
+<priority>0.5</priority>
+</url>
+<url>
+<loc>https://www.example.com/en/team/zeynep-arslan</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://www.example.com/en/team/zeynep-arslan" />
+<xhtml:link rel="alternate" hreflang="tr" href="https://www.example.com/tr/team/zeynep-arslan" />
+<changefreq>monthly</changefreq>
+<priority>0.5</priority>
+</url>
+<url>
+<loc>https://www.example.com/tr/team/zeynep-arslan</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://www.example.com/en/team/zeynep-arslan" />
+<xhtml:link rel="alternate" hreflang="tr" href="https://www.example.com/tr/team/zeynep-arslan" />
+<changefreq>monthly</changefreq>
+<priority>0.5</priority>
+</url>
+<url>
+<loc>https://www.example.com/en/team/omar-haddad</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://www.example.com/en/team/omar-haddad" />
+<xhtml:link rel="alternate" hreflang="tr" href="https://www.example.com/tr/team/omar-haddad" />
+<changefreq>monthly</changefreq>
+<priority>0.5</priority>
+</url>
+<url>
+<loc>https://www.example.com/tr/team/omar-haddad</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://www.example.com/en/team/omar-haddad" />
+<xhtml:link rel="alternate" hreflang="tr" href="https://www.example.com/tr/team/omar-haddad" />
+<changefreq>monthly</changefreq>
+<priority>0.5</priority>
+</url>
+<url>
+<loc>https://www.example.com/en/blog/first-time-buyers-guide</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://www.example.com/en/blog/first-time-buyers-guide" />
+<xhtml:link rel="alternate" hreflang="tr" href="https://www.example.com/tr/blog/first-time-buyers-guide" />
+<lastmod>2026-10-20</lastmod>
+<changefreq>monthly</changefreq>
+<priority>0.6</priority>
+</url>
+<url>
+<loc>https://www.example.com/tr/blog/first-time-buyers-guide</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://www.example.com/en/blog/first-time-buyers-guide" />
+<xhtml:link rel="alternate" hreflang="tr" href="https://www.example.com/tr/blog/first-time-buyers-guide" />
+<lastmod>2026-10-20</lastmod>
+<changefreq>monthly</changefreq>
+<priority>0.6</priority>
+</url>
+<url>
+<loc>https://www.example.com/en/blog/renting-guide-tenants</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://www.example.com/en/blog/renting-guide-tenants" />
+<xhtml:link rel="alternate" hreflang="tr" href="https://www.example.com/tr/blog/renting-guide-tenants" />
+<lastmod>2026-09-28</lastmod>
+<changefreq>monthly</changefreq>
+<priority>0.6</priority>
+</url>
+<url>
+<loc>https://www.example.com/tr/blog/renting-guide-tenants</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://www.example.com/en/blog/renting-guide-tenants" />
+<xhtml:link rel="alternate" hreflang="tr" href="https://www.example.com/tr/blog/renting-guide-tenants" />
+<lastmod>2026-09-28</lastmod>
+<changefreq>monthly</changefreq>
+<priority>0.6</priority>
+</url>
+<url>
+<loc>https://www.example.com/en/blog/investing-in-off-plan</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://www.example.com/en/blog/investing-in-off-plan" />
+<xhtml:link rel="alternate" hreflang="tr" href="https://www.example.com/tr/blog/investing-in-off-plan" />
+<lastmod>2026-09-05</lastmod>
+<changefreq>monthly</changefreq>
+<priority>0.6</priority>
+</url>
+<url>
+<loc>https://www.example.com/tr/blog/investing-in-off-plan</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://www.example.com/en/blog/investing-in-off-plan" />
+<xhtml:link rel="alternate" hreflang="tr" href="https://www.example.com/tr/blog/investing-in-off-plan" />
+<lastmod>2026-09-05</lastmod>
+<changefreq>monthly</changefreq>
+<priority>0.6</priority>
+</url>
+<url>
+<loc>https://www.example.com/en/blog/guide-for-foreign-buyers-in-turkey</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://www.example.com/en/blog/guide-for-foreign-buyers-in-turkey" />
+<xhtml:link rel="alternate" hreflang="tr" href="https://www.example.com/tr/blog/guide-for-foreign-buyers-in-turkey" />
+<lastmod>2026-08-17</lastmod>
+<changefreq>monthly</changefreq>
+<priority>0.6</priority>
+</url>
+<url>
+<loc>https://www.example.com/tr/blog/guide-for-foreign-buyers-in-turkey</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://www.example.com/en/blog/guide-for-foreign-buyers-in-turkey" />
+<xhtml:link rel="alternate" hreflang="tr" href="https://www.example.com/tr/blog/guide-for-foreign-buyers-in-turkey" />
+<lastmod>2026-08-17</lastmod>
+<changefreq>monthly</changefreq>
+<priority>0.6</priority>
+</url>
+<url>
+<loc>https://www.example.com/en/blog/market-report-autumn-2026</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://www.example.com/en/blog/market-report-autumn-2026" />
+<xhtml:link rel="alternate" hreflang="tr" href="https://www.example.com/tr/blog/market-report-autumn-2026" />
+<lastmod>2026-11-03</lastmod>
+<changefreq>monthly</changefreq>
+<priority>0.6</priority>
+</url>
+<url>
+<loc>https://www.example.com/tr/blog/market-report-autumn-2026</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://www.example.com/en/blog/market-report-autumn-2026" />
+<xhtml:link rel="alternate" hreflang="tr" href="https://www.example.com/tr/blog/market-report-autumn-2026" />
+<lastmod>2026-11-03</lastmod>
+<changefreq>monthly</changefreq>
+<priority>0.6</priority>
+</url>
+<url>
+<loc>https://www.example.com/en/blog/home-staging-tips</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://www.example.com/en/blog/home-staging-tips" />
+<xhtml:link rel="alternate" hreflang="tr" href="https://www.example.com/tr/blog/home-staging-tips" />
+<lastmod>2026-07-22</lastmod>
+<changefreq>monthly</changefreq>
+<priority>0.6</priority>
+</url>
+<url>
+<loc>https://www.example.com/tr/blog/home-staging-tips</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://www.example.com/en/blog/home-staging-tips" />
+<xhtml:link rel="alternate" hreflang="tr" href="https://www.example.com/tr/blog/home-staging-tips" />
+<lastmod>2026-07-22</lastmod>
+<changefreq>monthly</changefreq>
+<priority>0.6</priority>
+</url>
+</urlset>
