@@ -7,4 +7,4 @@
 3:[["children",{"s":{"n":"slug","t":"d","k":"market-report-autumn-2026","s":[]},"h":96,"c":"$Q4"}]]
 2:[["children",{"s":"blog","h":64,"c":"$Q3"}]]
 1:[["children",{"s":{"n":"locale","t":"d","k":"en","s":[]},"h":48,"c":"$Q2"}]]
-0:{"b":"navi6ZZqRtIeHH6lMAhnt","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+0:{"b":"XPAn-92fqL3iS4mFO3CZB","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
